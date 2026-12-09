@@ -7,79 +7,80 @@
   <title>Earlier Builds · Mike Harris</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+<div class="wrap">
 
   <header class="site-header">
-    <nav class="nav">
-      <div class="nav-logo">Mike Harris</div>
+    <a class="logo" href="index.html">Mike Harris</a>
+    <nav aria-label="Main">
       <ul class="nav-links">
-        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#experiments">Experiments</a></li>
+        <li><a href="index.html#notes">Notes</a></li>
+        <li><a href="earlier-builds.html" aria-current="page">Earlier builds</a></li>
         <li><a href="index.html#about">About</a></li>
-        <li><a href="earlier-builds.html" aria-current="page">Earlier Builds</a></li>
-        <li><a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
 
-    <!-- Earlier Builds -->
-    <section class="section" id="earlier-builds">
-      <p class="sec-label">Earlier Builds</p>
-      <p class="page-intro">Projects from before the AI experiments: VR prototypes and grad school builds.</p>
-      <div class="projects">
-
-        <article class="proj accent">
-          <div class="proj-num">01</div>
-          <h3 class="proj-title">VR Puzzler</h3>
-          <p class="proj-desc">Mobile VR dungeon game where players navigate and solve puzzles using orbs. Built as part of the Udacity VR Developer Nanodegree.</p>
-          <a href="https://github.com/mikeharris-github/Udacity-VR-Puzzler" class="proj-link" target="_blank" rel="noopener">↗</a>
-        </article>
-
-        <article class="proj">
-          <div class="proj-num">02</div>
-          <h3 class="proj-title">VR Night at the Museum</h3>
-          <p class="proj-desc">A mobile VR museum experience with interactive booths about VR technology and its history. Built with Unity.</p>
-          <a href="https://github.com/mikeharris-github/Udacity-VR-NightAtTheMuseum" class="proj-link" target="_blank" rel="noopener">↗</a>
-        </article>
-
-        <article class="proj">
-          <div class="proj-num">03</div>
-          <h3 class="proj-title">VR Apartment</h3>
-          <p class="proj-desc">Mobile VR app for Google Cardboard built in Unity. An interactive apartment environment users can explore and interact with.</p>
-          <a href="https://github.com/mikeharris-github/Udacity-VR-Apartment" class="proj-link" target="_blank" rel="noopener">↗</a>
-        </article>
-
-        <article class="proj">
-          <div class="proj-num">04</div>
-          <h3 class="proj-title">SE450 JPaint</h3>
-          <p class="proj-desc">Course project for SE450 (Object-Oriented Programming) at DePaul University, exploring core OOP design patterns through a paint application.</p>
-          <a href="https://github.com/mikeharris-github/SE450-JPaint" class="proj-link" target="_blank" rel="noopener">↗</a>
-        </article>
-
-        <article class="proj">
-          <div class="proj-num">05</div>
-          <h3 class="proj-title">SE452 WildCard</h3>
-          <p class="proj-desc">Group project for SE452 at DePaul University. A collaborative team build submitted as part of the course curriculum.</p>
-          <a href="https://github.com/mikeharris-github/SE452-WildCard" class="proj-link" target="_blank" rel="noopener">↗</a>
-        </article>
-
-        <article class="proj proj-empty">
-        </article>
-
-      </div>
+    <section class="page-head">
+      <h1>Earlier builds</h1>
+      <p>Before AI tools: VR prototypes and software engineering projects, 2017–2023.</p>
     </section>
+
+    <div class="builds">
+
+      <a class="build" href="https://github.com/mikeharris-github/Udacity-VR-Puzzler" target="_blank" rel="noopener">
+        <span class="build-num">01</span>
+        <h2 class="build-title">VR Puzzler</h2>
+        <p class="build-desc">Mobile VR dungeon game where players navigate and solve puzzles using orbs. Built as part of the Udacity VR Developer Nanodegree.</p>
+        <span class="build-link">View on GitHub ↗</span>
+      </a>
+
+      <a class="build" href="https://github.com/mikeharris-github/Udacity-VR-NightAtTheMuseum" target="_blank" rel="noopener">
+        <span class="build-num">02</span>
+        <h2 class="build-title">VR Night at the Museum</h2>
+        <p class="build-desc">A mobile VR museum experience with interactive booths about VR technology and its history. Built with Unity.</p>
+        <span class="build-link">View on GitHub ↗</span>
+      </a>
+
+      <a class="build" href="https://github.com/mikeharris-github/Udacity-VR-Apartment" target="_blank" rel="noopener">
+        <span class="build-num">03</span>
+        <h2 class="build-title">VR Apartment</h2>
+        <p class="build-desc">Mobile VR app for Google Cardboard built in Unity. An interactive apartment environment users can explore and interact with.</p>
+        <span class="build-link">View on GitHub ↗</span>
+      </a>
+
+      <a class="build" href="https://github.com/mikeharris-github/SE450-JPaint" target="_blank" rel="noopener">
+        <span class="build-num">04</span>
+        <h2 class="build-title">SE450 JPaint</h2>
+        <p class="build-desc">Course project for SE450 (Object-Oriented Programming) at DePaul University, exploring core OOP design patterns through a paint application.</p>
+        <span class="build-link">View on GitHub ↗</span>
+      </a>
+
+      <a class="build" href="https://github.com/mikeharris-github/SE452-WildCard" target="_blank" rel="noopener">
+        <span class="build-num">05</span>
+        <h2 class="build-title">SE452 WildCard</h2>
+        <p class="build-desc">Group project for SE452 at DePaul University. A collaborative team build submitted as part of the course curriculum.</p>
+        <span class="build-link">View on GitHub ↗</span>
+      </a>
+
+    </div>
 
   </main>
 
   <footer class="site-footer">
-    <div class="footer-logo">Mike Harris</div>
-    <div class="footer-note">&copy; 2026</div>
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
   </footer>
 
+</div>
 </body>
 </html>
