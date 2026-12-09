@@ -270,6 +270,10 @@ a.note:hover .note-title { color: var(--accent); }
 .build-desc { font-size: 15px; line-height: 1.55; color: var(--muted); }
 .build-link { font-size: 14px; color: var(--accent); margin-top: auto; }
 
+/* ─── About page ─────────────────────── */
+.prose { max-width: 680px; padding-bottom: 88px; }
+.prose p { font-size: 18px; line-height: 1.7; color: var(--muted); margin-bottom: 24px; }
+
 /* ─── Footer ─────────────────────────── */
 .site-footer {
   display: flex;
@@ -292,6 +296,7 @@ a.note:hover .note-title { color: var(--accent); }
   .hero h1 { font-size: 40px; }
   .hero p { font-size: 17px; }
   .page-head h1 { font-size: 34px; }
-  .section, .builds { padding-bottom: 64px; }
+  .section, .builds, .prose { padding-bottom: 64px; }
+  .prose p { font-size: 17px; }
   .about h2 { flex-basis: 100%; }
 }
