@@ -271,6 +271,14 @@ a.note:hover .note-title { color: var(--accent); }
 .build-link { font-size: 14px; color: var(--accent); margin-top: auto; }
 
 /* ─── About page ─────────────────────── */
+.headshot {
+  display: block;
+  width: 160px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 28px;
+}
 .prose { max-width: 680px; padding-bottom: 88px; }
 .prose p { font-size: 18px; line-height: 1.7; color: var(--muted); margin-bottom: 24px; }
 
