@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>1,000 Days · Mike Harris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Mike Harris</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#experiments">Experiments</a></li>
+        <li><a href="index.html#notes">Notes</a></li>
+        <li><a href="days.html" aria-current="page">1,000 days</a></li>
+        <li><a href="earlier-builds.html">Earlier builds</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>1,000 days of building with AI</h1>
+      <p>One small step every day: a fix, a feature, a note or an experiment. This is the running log.</p>
+    </section>
+
+    <section class="days-stats" aria-label="Progress">
+      <div class="stat"><span class="stat-num" id="stat-today">–</span><span class="stat-label">Today</span></div>
+      <div class="stat"><span class="stat-num" id="stat-logged">–</span><span class="stat-label">Days logged</span></div>
+      <div class="stat"><span class="stat-num" id="stat-streak">–</span><span class="stat-label">Current streak</span></div>
+    </section>
+
+    <section class="section" aria-label="All 1,000 days">
+      <div class="grid-days" id="grid" role="img" aria-label="Grid of 1,000 days, logged days filled in"></div>
+      <div class="grid-legend"><span><i class="sq sq-done"></i>Logged</span><span><i class="sq sq-today"></i>Today</span><span><i class="sq"></i>Ahead</span></div>
+    </section>
+
+    <section class="section" aria-label="Log">
+      <div class="section-head"><h2>The log</h2></div>
+      <div class="log" id="log"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
+  </footer>
+
+</div>
+<script src="days.js"></script>
+</body>
+</html>
