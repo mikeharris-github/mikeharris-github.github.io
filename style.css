@@ -373,7 +373,18 @@ a.note:hover .note-title { color: var(--accent); }
 .footer-links a:hover { color: var(--accent); }
 
 /* ─── Small screens ──────────────────── */
+/* ─── Notes page and single note ────── */
+.notes-page { margin-top: 0; }
+
+.note-page { max-width: 680px; padding-top: 56px; }
+.back-link { display: inline-block; font-size: 15px; color: var(--soft); margin-bottom: 28px; }
+.back-link:hover { color: var(--accent); }
+.note-page h1 { font-size: 40px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; margin-bottom: 12px; }
+.note-meta { font-size: 15px; color: var(--soft); margin-bottom: 36px; }
+
 @media (max-width: 640px) {
+  .note-page { padding-top: 40px; }
+  .note-page h1 { font-size: 32px; }
   .nav-links { gap: 20px; }
   .hero { padding: 40px 0 64px; }
   .hero h1 { font-size: 40px; }
