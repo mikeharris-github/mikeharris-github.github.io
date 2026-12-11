@@ -1,0 +1,50 @@
+{
+  "start": "2026-12-08",
+  "goal": 1000,
+  "days": [
+    {
+      "day": 3,
+      "date": "2026-12-10",
+      "summary": "Rewrote the first paragraph of my About page.",
+      "did": [
+        "Rewrote my About intro to say plainly who I build for and how I decide what to build.",
+        "Matched the homepage line to it.",
+        "Planned a small context file so AI coding tools follow this site's rules automatically."
+      ],
+      "learned": [
+        "A domain is the address and hosting is the house. They can be changed independently.",
+        "GitHub Pages on the free plan needs a public repository.",
+        "What people mean by an AI \"second brain,\" and how to try one without putting anything private in it."
+      ]
+    },
+    {
+      "day": 2,
+      "date": "2026-12-09",
+      "summary": "Redesigned the whole site with AI tools in one day.",
+      "did": [
+        "Moved my older projects to their own Earlier Builds page.",
+        "Studied three personal sites I like and picked a cleaner direction.",
+        "Mocked up a new homepage, then shipped the redesign, an About page, a photo and a favicon.",
+        "Kept search engines out while the site is a work in progress."
+      ],
+      "learned": [
+        "Clean and simple beats bold and busy for a site like this.",
+        "Handing an AI coding tool a concrete design to match works far better than describing one.",
+        "Reviewing every change as a preview before publishing makes it safe to move fast."
+      ]
+    },
+    {
+      "day": 1,
+      "date": "2026-12-08",
+      "summary": "Rescued my domain and started a 15-minutes-a-day plan.",
+      "did": [
+        "Wrote a plan: one small improvement a day, growing into bigger AI projects.",
+        "Found my domain had lapsed, bought it back and reconnected it to the site.",
+        "Listed what bugged me about the site and fixed the first item."
+      ],
+      "learned": [
+        "How DNS records point a domain at wherever a site is hosted."
+      ]
+    }
+  ]
+}
