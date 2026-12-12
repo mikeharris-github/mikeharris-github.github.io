@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 4,
+      "date": "2026-12-11",
+      "summary": "Published two notes and a Tools page, and set up a nightly routine to help write this log.",
+      "did": [
+        "Wrote and published two notes, \"Why I'm building this\" and \"What I use AI for as a PM,\" by talking them through with Claude.",
+        "Added a Tools page listing the AI tools I use at work and on my own.",
+        "Gave Claude a screenshot of my Things to-do list and had it turn the items into 14 tasks.",
+        "Used an AI agent (Claude Duet) to set up a nightly routine that drafts this log's entry, which I approve before it goes live."
+      ],
+      "learned": [
+        "AI is better as my editor than my writer. When it writes from scratch, it doesn't sound like me.",
+        "A screenshot works fine as input. Claude read my list straight from the image."
+      ]
+    },
+    {
       "day": 3,
       "date": "2026-12-10",
       "summary": "Rewrote the first paragraph of my About page.",
