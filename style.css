@@ -382,7 +382,16 @@ a.note:hover .note-title { color: var(--accent); }
 .note-page h1 { font-size: 40px; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; margin-bottom: 12px; }
 .note-meta { font-size: 15px; color: var(--soft); margin-bottom: 36px; }
 
+/* ─── Tools page ─────────────────────── */
+.tools { max-width: 720px; }
+.tools-group { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); margin: 8px 0 4px; }
+.tool-list { margin-bottom: 40px; }
+.tool { display: grid; grid-template-columns: 180px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.tool-name { font-size: 17px; font-weight: 600; }
+.tool-desc { font-size: 16px; line-height: 1.55; color: var(--muted); }
+
 @media (max-width: 640px) {
+  .tool { grid-template-columns: 1fr; gap: 4px; }
   .note-page { padding-top: 40px; }
   .note-page h1 { font-size: 32px; }
   .nav-links { gap: 20px; }
