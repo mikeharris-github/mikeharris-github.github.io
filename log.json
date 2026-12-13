@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 5,
+      "date": "2026-12-12",
+      "summary": "Added a Now box to my About page and revised both of my notes.",
+      "did": [
+        "Added a Now box to my About page, with what I'm building and learning and a link to this log.",
+        "Revised my first note, adding the line \"consistency beats the perfect plan.\"",
+        "Rewrote \"What I use AI for as a PM,\" which now covers five things.",
+        "Used an AI agent (Claude Duet) to check my site changes and to publish Day 4 of this log."
+      ],
+      "learned": [
+        "A Now box on my About page does the job. I didn't need a separate page.",
+        "I kept my own wording on the first note instead of taking the AI's suggested edits."
+      ]
+    },
+    {
       "day": 4,
       "date": "2026-12-11",
       "summary": "Published two notes and a Tools page, and set up a nightly routine to help write this log.",
