@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>How AI shows up in how we build, from idea to release · Mike Harris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">Mike Harris</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="../index.html#experiments">Experiments</a></li>
+        <li><a href="../notes.html" aria-current="page">Notes</a></li>
+        <li><a href="../days.html">1,000 days</a></li>
+        <li><a href="../earlier-builds.html">Earlier builds</a></li>
+        <li><a href="../about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="note-page">
+      <a class="back-link" href="../notes.html">← All notes</a>
+      <h1>How AI shows up in how we build, from idea to release</h1>
+      <p class="note-meta">December 2026</p>
+      <div class="prose">
+        <p>AI has changed a lot about how my teams build software. It hasn't changed where our problems come from.</p>
+        <p>The pain points worth solving still come from users: market teams telling us where the tool slows them down or can't do what they need. Other work comes from outside the team, like company-wide initiatives, security findings, upgrades and tech debt. AI doesn't find the problems; it helps us get to good solutions faster.</p>
+        <h2>Before we write any code</h2>
+        <p>Once I understand the problem, I use AI to brainstorm ways to solve it. Sometimes it suggests an approach I hadn't considered. More often it sharpens one I already have.</p>
+        <p>Then I build a clickable prototype that follows our team's design guidelines, sometimes starting from screenshots of the real tool. It usually takes a couple of hours. I tinker with it on my own first, then walk through it with my developers and iterate on it live based on their feedback.</p>
+        <p>On a recent feature, I also put the prototype in front of a pilot market before we wrote any code. They asked for more than we could build quickly (of course), so we agreed on phases, starting with an MVP they could use right away. Seeing the full wish list early meant we could design phase one without boxing ourselves in. And once they're using it, they'll think of things none of us, them included, had considered. Better to hear that early than at the end.</p>
+        <h2>During development</h2>
+        <p>I try to stay out of my developers' way, but I see where AI fits. For complex work, a developer or tech lead first figures out the technical approach, which shapes how we break the work into stories. I use AI to draft those stories from a template. Ticket writing used to be a grind, and now it mostly isn't.</p>
+        <p>Developers use AI-assisted development to move faster. We learned its limits the hard way, though. Early on, we let an AI coding agent work out the technical solution and write the tickets on its own. It struggled with both, and even with a solid solution, its tickets still need real work. Now AI assists, people stay in charge, and it works much better.</p>
+        <p>Testing is the part I know least. I know AI helps with unit tests, but I want to understand how my team actually uses it. That's next on my list.</p>
+        <h2>Release and after</h2>
+        <p>Our AI tools are connected to our code, so they write the first draft of our release notes. Developers and I clean them up and add detail where something needs more explanation. For bigger features, I use AI to draft a feature guide (what it does, how to use it, the problem it solves) and link it from the release notes.</p>
+        <p>When something breaks, the process is the same. AI just speeds it up: building the fix, testing it and getting it out.</p>
+        <h2>What I've learned so far</h2>
+        <p>Our release schedule didn't change. What changed is how much fits into each release and the quality of what ships. And AI works best as an assistant at every step, not as a replacement for any of them.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="../tools.html">Tools</a>
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>
