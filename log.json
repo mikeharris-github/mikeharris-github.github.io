@@ -3,6 +3,20 @@
   "goal": 1000,
   "days": [
     {
+      "day": 6,
+      "date": "2026-12-13",
+      "summary": "Published two more notes and fixed a bug on my Notes page.",
+      "did": [
+        "Published \"How AI shows up in how we build, from idea to release.\"",
+        "Published \"When building gets fast, product becomes the bottleneck.\"",
+        "Found and fixed a bug that hid a note on my Notes page, my first real fix using AI.",
+        "Narrowed a line in \"What I use AI for as a PM\" to make clear the fast prototypes are for internal tools."
+      ],
+      "learned": [
+        "A link inside an HTML comment is in the file but never shows on the page."
+      ]
+    },
+    {
       "day": 5,
       "date": "2026-12-12",
       "summary": "Added a Now box to my About page and revised both of my notes.",
