@@ -3,6 +3,19 @@
   "goal": 1000,
   "days": [
     {
+      "day": 7,
+      "date": "2026-12-14",
+      "summary": "Added reading time to my notes and an X link to my site footer.",
+      "did": [
+        "Added an estimated reading time to my notes, then kept it on the note pages only.",
+        "Added a link to my X account in the footer of every page.",
+        "Used an AI agent (Claude Duet) to set up a weekly routine that turns this log into a three-bullet summary."
+      ],
+      "learned": [
+        "Reading time fits better on each note's own page than on the lists."
+      ]
+    },
+    {
       "day": 6,
       "date": "2026-12-13",
       "summary": "Published two more notes and fixed a bug on my Notes page.",
