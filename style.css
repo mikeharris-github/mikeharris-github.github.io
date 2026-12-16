@@ -454,3 +454,13 @@ a.note:hover .note-title { color: var(--accent); }
 .latest-label { font-size: 13px; color: var(--soft); }
 .latest-summary { font-size: 16px; }
 .latest-day:hover .latest-summary { color: var(--accent); }
+
+.building-now {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--muted);
+  margin: -8px 0 20px;
+}
+.building-now .dot { flex: none; position: relative; top: -1px; }
