@@ -110,7 +110,7 @@ ul { list-style: none; }
 /* ─── Experiment cards ───────────────── */
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 28px;
 }
 
@@ -154,6 +154,12 @@ ul { list-style: none; }
 .dot-open {
   background: transparent;
   border: 1.5px solid var(--soft);
+}
+
+.up-next {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 24px;
 }
 
 .card-title {
