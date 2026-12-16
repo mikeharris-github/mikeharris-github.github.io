@@ -437,3 +437,20 @@ a.note:hover .note-title { color: var(--accent); }
   .grid-days { grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 2px; }
   .entry-body { padding-left: 0; }
 }
+
+/* ─── Latest 1,000-days entry ─────────── */
+.latest-day {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: #f4f1ec;
+  color: inherit;
+  text-decoration: none;
+  max-width: 640px;
+}
+.latest-day[hidden] { display: none; }
+.latest-label { font-size: 13px; color: var(--soft); }
+.latest-summary { font-size: 16px; }
+.latest-day:hover .latest-summary { color: var(--accent); }

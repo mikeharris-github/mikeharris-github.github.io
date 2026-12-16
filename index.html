@@ -91,6 +91,18 @@
       </div>
     </section>
 
+    <section class="section" id="days">
+      <div class="section-head">
+        <h2>1,000 days</h2>
+        <a class="more-link" href="days.html">See all →</a>
+      </div>
+      <p class="intro">Something toward learning AI every day, logged in public.</p>
+      <a class="latest-day" id="latest-day" href="days.html" hidden>
+        <span class="latest-label" id="latest-label"></span>
+        <span class="latest-summary" id="latest-summary"></span>
+      </a>
+    </section>
+
     <section class="section" id="earlier">
       <div class="section-head">
         <h2>Earlier builds</h2>
@@ -124,5 +136,14 @@
   </footer>
 
 </div>
+<script>
+fetch('log.json').then(function(r){return r.json();}).then(function(d){
+  var e=d.days.slice().sort(function(a,b){return b.day-a.day;})[0]; if(!e) return;
+  var dt=new Date(e.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'});
+  document.getElementById('latest-label').textContent='Latest: Day '+e.day+' · '+dt;
+  document.getElementById('latest-summary').textContent=e.summary;
+  document.getElementById('latest-day').hidden=false;
+}).catch(function(){});
+</script>
 </body>
 </html>
