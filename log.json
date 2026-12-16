@@ -3,6 +3,20 @@
   "goal": 1000,
   "days": [
     {
+      "day": 8,
+      "date": "2026-12-15",
+      "summary": "Made my first direct call to the Claude API and wrote up what I learned.",
+      "did": [
+        "Made my first direct call to the Claude API from Terminal. No app, no SDK, just a raw request and JSON back.",
+        "Published a note: \"What setting up the Claude API taught me about learning with AI.\"",
+        "Installed Claude Code in Terminal, fixing a PATH issue along the way."
+      ],
+      "learned": [
+        "AI will hand you the advanced version. Ask for the simplest one, and know why each step matters.",
+        "A newly installed command only works once its folder is on your PATH."
+      ]
+    },
+    {
       "day": 7,
       "date": "2026-12-14",
       "summary": "Added reading time to my notes and an X link to my site footer.",
