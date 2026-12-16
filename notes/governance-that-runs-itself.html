@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Governance that runs itself: linting an API spec in CI · Mike Harris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo" href="../index.html">Mike Harris</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="../index.html#experiments">Experiments</a></li>
+        <li><a href="../notes.html" aria-current="page">Notes</a></li>
+        <li><a href="../days.html">1,000 days</a></li>
+        <li><a href="../earlier-builds.html">Earlier builds</a></li>
+        <li><a href="../about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="note-page">
+      <a class="back-link" href="../notes.html">← All notes</a>
+      <h1>Governance that runs itself: linting an API spec in CI</h1>
+      <p class="note-meta">December 2026 · 2 min read</p>
+      <div class="prose">
+        <p>A lot of API governance still runs as a review: a team writes an API, then waits for someone to check it against the standards. I wanted to see what it looks like when the standards check themselves.</p>
+        <h2>What I built</h2>
+        <p>I wrote an OpenAPI spec for a small made-up API with one endpoint. Then I checked it with Spectral, an open-source linter that compares a spec against a set of rules.</p>
+        <p>The standard rules found six problems: no server address, no owner, no descriptions, no operation names and no tags. All of them are documentation gaps, and the rules caught every one.</p>
+        <p>They didn't catch the one that mattered most: the API had no authentication at all.</p>
+        <h2>Adding my own rule</h2>
+        <p>So I wrote a custom rule: every API must define how callers authenticate. I set it as an error, not a warning, so it blocks. Then I fixed the spec until it passed.</p>
+        <h2>Putting it in the pipeline</h2>
+        <p>A check only works if it runs every time. I put the spec and the rules in a GitHub repo and added a GitHub Actions workflow that lints every change. Then I opened a pull request that removed authentication. The check failed in under a minute, before the change could be merged.</p>
+        <h2>What I took away</h2>
+        <p><strong>The defaults check documentation, not risk.</strong> You have to write the rules that matter to you.</p>
+        <p><strong>Severity is a policy decision.</strong> Choosing which rules block a release and which only warn is where governance judgment comes in.</p>
+        <p><strong>Not everything can be automated.</strong> A linter can't tell you whether an API should exist, duplicates another one or exposes data it shouldn't. People still decide those, but they're freed from checking the basics.</p>
+        <p>Automate the objective checks, and save human review for the calls that need judgment.</p>
+      </div>
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="../tools.html">Tools</a>
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/mharrisbuilds" target="_blank" rel="noopener">X</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
+  </footer>
+
+</div>
+</body>
+</html>
