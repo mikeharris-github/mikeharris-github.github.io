@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 10,
+      "date": "2026-12-17",
+      "summary": "Built a small pizza API from spec to running service, and gave my MCP server a second tool.",
+      "did": [
+        "Wrote an OpenAPI spec for a pizza-building API one endpoint at a time, checking each against my Spectral rules.",
+        "Built the service in Java with Spring Boot: five endpoints, an API key check, and errors that say how to fix the problem.",
+        "Built my first pizza with a curl request: \"The Spicy Pan,\" $16.50.",
+        "Wrote a README with a three-step quickstart, from starting the service to a first call.",
+        "Added a second tool to my MCP server and watched Claude pick between the two based only on their descriptions."
+      ],
+      "learned": [
+        "Requiring an API key from the start makes onboarding (get a key, make a first call) part of the product, not an afterthought.",
+        "In MCP, describe each input on the input itself. A note in the tool's main description is easy for an AI caller to miss."
+      ]
+    },
+    {
       "day": 9,
       "date": "2026-12-16",
       "summary": "Tested what an AI coding tool reports about itself, put an API rule check in CI, and built my first MCP server.",
