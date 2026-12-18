@@ -3,6 +3,23 @@
   "goal": 1000,
   "days": [
     {
+      "day": 11,
+      "date": "2026-12-18",
+      "summary": "Got Claude working with my Pizza Builder API through an MCP server, then put the whole project on GitHub.",
+      "did": [
+        "Built an MCP server with 5 tools, so Claude can check the menu, build a pizza and look it up through my API.",
+        "Broke it on purpose. With the API off, Claude only got \"Error executing tool.\" I added handling so it now says what's wrong and how to fix it.",
+        "Moved each input's description onto the input itself, so an AI caller sees which values are allowed.",
+        "Pushed Pizza Builder to a public GitHub repo, kept my email private, and added a Spectral check that runs on every push.",
+        "Wrote a safeguards roadmap: how to keep random agents from placing orders, and how the restaurant and the customer each stay protected."
+      ],
+      "learned": [
+        "An MCP tool is built for an AI finishing a task. An endpoint is built for a developer writing code. They don't have to match one to one.",
+        "Keep business rules in the service, not the MCP server, so developers and agents get the same rules.",
+        "An agent can only use the MCP servers someone has connected. That choice is the first layer of protection."
+      ]
+    },
+    {
       "day": 10,
       "date": "2026-12-17",
       "summary": "Built a small pizza API from spec to running service, and gave my MCP server a second tool.",
