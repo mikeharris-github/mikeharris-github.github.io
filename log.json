@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 12,
+      "date": "2026-12-19",
+      "summary": "Worked out how an AI should order a pizza safely: quote first, then order. Wrote the spec and planned sign-in with OAuth.",
+      "did": [
+        "Split ordering into two steps: a quote with a price and an ID, then an order that uses that quote. No one-step \"just order it.\"",
+        "Wrote the spec for it. Quotes expire after 15 minutes, work only once, and return a clear error for a wrong, expired or used quote ID. Spectral passes.",
+        "Mapped where the safeguards live: the app's approval prompt, the MCP server, and the API's own business rules.",
+        "Planned OAuth sign-in with Auth0 and drew who talks to whom, from the user to my Java service."
+      ],
+      "learned": [
+        "An OAuth token says which customer an app is acting for and what they allowed. An API key says which system is calling.",
+        "An AI spending money needs the read-back a pizza place gives you: here's your order and total, want to place it?",
+        "Hard rules belong in the API. An app's approval prompt can be switched to \"always allow.\""
+      ]
+    },
+    {
       "day": 11,
       "date": "2026-12-18",
       "summary": "Got Claude working with my Pizza Builder API through an MCP server, then put the whole project on GitHub.",
