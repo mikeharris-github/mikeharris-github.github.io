@@ -540,3 +540,48 @@ a.note:hover .note-title { color: var(--accent); }
   .cs-stats .stat-num { font-size: 20px; }
 }
 .prose .code-caption { font-size: 13px; line-height: 1.5; margin: 0; color: var(--soft); }
+
+/* ─── Sequence diagram ───────────────── */
+.seq { margin: 8px 0 36px; padding: 24px; background: #f4f1ec; border-radius: 12px; }
+.prose .seq-cap, .seq-cap { font-size: 13px; color: var(--soft); margin: 0 0 16px; }
+.seq-heads { display: flex; justify-content: space-between; gap: 16px; }
+.seq-actor {
+  flex: 0 0 140px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 13px; font-weight: 600; line-height: 1.35;
+  color: var(--text); background: #fff; border: 1px solid #e2ddd4; border-radius: 8px; padding: 10px 8px;
+}
+.seq-body { position: relative; list-style: none; margin: 0 70px; padding: 8px 0 4px; }
+.seq-body::before, .seq-body::after {
+  content: ""; position: absolute; top: 0; bottom: 0; border-left: 1.5px dashed #cfc8bc;
+}
+.seq-body::before { left: 0; }
+.seq-body::after { right: 0; }
+.seq-msg { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 0; }
+.seq-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; line-height: 1.45;
+  color: var(--muted); text-align: center; padding: 0 14px;
+}
+.seq-label b { color: var(--text); font-weight: 600; }
+.seq-err .seq-label b { color: var(--accent); }
+.seq-step {
+  display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; margin-right: 6px;
+  border-radius: 50%; background: var(--text); color: #fff; font-family: var(--sans); font-size: 11px; font-weight: 600;
+  vertical-align: 1px;
+}
+.seq-line { position: relative; align-self: stretch; height: 0; border-top: 1.5px solid var(--text); }
+.seq-res { border-top-style: dashed; border-top-color: var(--soft); }
+.seq-err .seq-res { border-top-color: var(--accent); }
+.seq-line::after {
+  content: ""; position: absolute; top: -6px; width: 0; height: 0;
+  border-top: 5.5px solid transparent; border-bottom: 5.5px solid transparent;
+}
+.seq-req::after { right: 0; border-left: 9px solid var(--text); }
+.seq-res::after { left: 0; border-right: 9px solid var(--soft); }
+.seq-err .seq-res::after { border-right-color: var(--accent); }
+.prose .seq-note, .seq-note { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 14px 0 0; text-align: center; }
+.seq-note b { color: var(--accent); font-weight: 600; }
+@media (max-width: 640px) {
+  .seq { padding: 18px 14px; }
+  .seq-actor { flex-basis: 108px; font-size: 12px; }
+  .seq-body { margin: 0 54px; }
+  .seq-label { font-size: 12px; padding: 0 8px; }
+}

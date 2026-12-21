@@ -53,12 +53,40 @@
           <div class="cs-row"><span class="cs-label">API key</span><span class="cs-val">Every call needs one. The repo includes a demo key, so you can make your first call in about a minute.</span></div>
         </div>
 
-        <div class="code-panel cs-code">
-          <p class="code-caption">Quote first, then order</p>
-<pre><b>POST</b> /quotes → <b>201</b> { "id": "q_…", "price": 16.50 }
-<b>POST</b> /orders { "quote_id": "q_…" } → <b>201</b>
-<b>POST</b> /orders { "quote_id": "q_…" } → <b class="accent">409</b> quote already used</pre>
-        </div>
+        <figure class="seq" aria-labelledby="seq-cap">
+          <figcaption id="seq-cap" class="seq-cap">Quote first, then order</figcaption>
+          <div class="seq-heads">
+            <span class="seq-actor">Your app or AI assistant</span>
+            <span class="seq-actor">Pizza Builder API</span>
+          </div>
+          <ol class="seq-body">
+            <li class="seq-msg">
+              <span class="seq-label"><span class="seq-step">1</span><b>POST</b> /quotes</span>
+              <span class="seq-line seq-req" aria-hidden="true"></span>
+            </li>
+            <li class="seq-msg">
+              <span class="seq-label"><b>201</b> quote ID and price, good for 15 min</span>
+              <span class="seq-line seq-res" aria-hidden="true"></span>
+            </li>
+            <li class="seq-msg">
+              <span class="seq-label"><span class="seq-step">2</span><b>POST</b> /orders with the quote ID</span>
+              <span class="seq-line seq-req" aria-hidden="true"></span>
+            </li>
+            <li class="seq-msg">
+              <span class="seq-label"><b>201</b> order placed</span>
+              <span class="seq-line seq-res" aria-hidden="true"></span>
+            </li>
+            <li class="seq-msg">
+              <span class="seq-label"><span class="seq-step">3</span><b>POST</b> /orders with the same quote ID</span>
+              <span class="seq-line seq-req" aria-hidden="true"></span>
+            </li>
+            <li class="seq-msg seq-err">
+              <span class="seq-label"><b>409</b> quote already used</span>
+              <span class="seq-line seq-res" aria-hidden="true"></span>
+            </li>
+          </ol>
+          <p class="seq-note">Waited more than 15 minutes? <b>409</b> quote expired. Get a new quote and try again.</p>
+        </figure>
 
         <h2>Decisions I made</h2>
         <p><strong>Spec first, checked on every push.</strong> I wrote the OpenAPI spec before any code. Spectral lints it in GitHub Actions, and a custom rule fails the build if an endpoint has no authentication.</p>
