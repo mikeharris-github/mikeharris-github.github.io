@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
-  <title>Mike Harris · Notes on building with AI</title>
+  <title>Mike Harris · Product manager for developer platforms</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -19,9 +19,9 @@
     <a class="logo" href="index.html">Mike Harris</a>
     <nav aria-label="Main">
       <ul class="nav-links">
+        <li><a href="index.html#lab">Lab</a></li>
         <li><a href="notes.html">Notes</a></li>
         <li><a href="days.html">1,000 days</a></li>
-        <li><a href="earlier-builds.html">Earlier builds</a></li>
         <li><a href="about.html">About</a></li>
       </ul>
     </nav>
@@ -30,13 +30,53 @@
   <main>
 
     <section class="hero">
-      <h1>Notes on building with AI.</h1>
-      <p>I'm a product manager who builds platforms for both internal and external users. This is my lab: small experiments with AI tools, what broke, and what worked.</p>
+      <h1>Product manager for developer platforms.</h1>
+      <p>Most of my product work has been on platforms other teams build on: an API developer portal for a financial services company, and configuration tools for teams running thousands of restaurants. This site is my lab: small experiments with APIs, developer onboarding and AI agents, and notes on what broke and what worked.</p>
+      <a class="hero-link" href="#lab">Start with Pizza Builder →</a>
+    </section>
+
+    <section class="section" id="lab">
+      <div class="section-head">
+        <h2>Lab</h2>
+      </div>
+      <p class="intro">Things I build to learn, and what I find along the way.</p>
+
+      <div class="lab-card">
+        <div class="lab-main">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Building now</p>
+          <h3 class="lab-title"><a href="pizza-builder.html">Pizza Builder</a></h3>
+          <p class="lab-desc">A small pizza API, built spec-first, with an MCP server so an AI assistant can use it. Pricing and ordering are separate steps, so nothing gets ordered without a quote first.</p>
+          <div class="tags tags-sm">
+            <span class="tag">OpenAPI</span>
+            <span class="tag">Java / Spring Boot</span>
+            <span class="tag">Spectral in CI</span>
+            <span class="tag">MCP server</span>
+          </div>
+          <div class="lab-links">
+            <a class="lab-link-primary" href="pizza-builder.html">Read the case study →</a>
+            <a class="lab-link" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </div>
+        <div class="code-panel" aria-label="Example request and error response">
+<pre><b>POST</b> /quotes
+{ "size": "large", "crust": "pan",
+  "toppings": ["pineapple"] }</pre>
+          <hr />
+<pre><b class="accent">400</b> Bad Request
+{
+  "code": "unknown_topping",
+  "field": "toppings",
+  "fix": "See GET /toppings for the menu"
+}</pre>
+          <p class="code-caption">Every error tells you how to fix it.</p>
+        </div>
+      </div>
+
     </section>
 
     <section class="section" id="notes">
       <div class="section-head">
-        <h2>Notes</h2>
+        <h2>Notes on building with AI</h2>
         <a class="more-link" href="notes.html">See all →</a>
       </div>
       <div class="notes">
@@ -64,10 +104,6 @@
           <span class="note-title">Why I'm building this</span>
           <span class="note-date">Dec 2026</span>
         </a>
-        <div class="note note-draft">
-          <span class="note-title">How I work with Claude Code</span>
-          <span class="pill">In progress</span>
-        </div>
       </div>
     </section>
 
@@ -77,26 +113,10 @@
         <a class="more-link" href="days.html">See all →</a>
       </div>
       <p class="intro">Something toward learning AI every day, logged in public.</p>
-      <p class="building-now"><span class="dot" aria-hidden="true"></span>Building now: a small pizza-ordering API with its own developer portal.</p>
       <a class="latest-day" id="latest-day" href="days.html" hidden>
         <span class="latest-label" id="latest-label"></span>
         <span class="latest-summary" id="latest-summary"></span>
       </a>
-    </section>
-
-    <section class="section" id="earlier">
-      <div class="section-head">
-        <h2>Earlier builds</h2>
-        <a class="more-link" href="earlier-builds.html">See all →</a>
-      </div>
-      <p class="intro">Before AI tools: VR prototypes and software engineering projects, 2017–2023.</p>
-      <div class="tags">
-        <span class="tag">VR Puzzler</span>
-        <span class="tag">VR Night at the Museum</span>
-        <span class="tag">VR Apartment</span>
-        <span class="tag">SE450 JPaint</span>
-        <span class="tag">SE452 WildCard</span>
-      </div>
     </section>
 
     <section class="about" id="about">
