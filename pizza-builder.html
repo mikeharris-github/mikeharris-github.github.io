@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Pizza Builder · Mike Harris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Mike Harris</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#lab" aria-current="page">Lab</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="days.html">1,000 days</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="note-page">
+      <a class="back-link" href="index.html#lab">← Back to Lab</a>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Building now · Started Dec 2026</p>
+      <h1>Pizza Builder</h1>
+      <p class="lede">A small pizza API, built spec-first, with an MCP server so an AI assistant can use it.</p>
+      <a class="lab-link-primary" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
+
+      <div class="cs-stats">
+        <div class="stat"><span class="stat-num">7</span><span class="stat-label">endpoints</span></div>
+        <div class="stat"><span class="stat-num">15 min</span><span class="stat-label">quotes expire</span></div>
+        <div class="stat"><span class="stat-num">~1 min</span><span class="stat-label">to a first call</span></div>
+      </div>
+
+      <div class="prose">
+        <h2>Why I built it</h2>
+        <p>I've spent years on API platforms: developer portals, onboarding and governance. I wanted to work through every step of an API myself, the way a developer on the other side of the portal does. Pizza is low-stakes and easy to picture, so the focus stays on the API.</p>
+
+        <h2>What it does</h2>
+        <div class="cs-rows">
+          <div class="cs-row"><span class="cs-label">Browse the menu</span><span class="cs-val"><code>GET /sizes</code>, <code>/crusts</code> and <code>/toppings</code></span></div>
+          <div class="cs-row"><span class="cs-label">Get a price</span><span class="cs-val"><code>POST /quotes</code> returns a priced quote that expires after 15 minutes.</span></div>
+          <div class="cs-row"><span class="cs-label">Place the order</span><span class="cs-val"><code>POST /orders</code> takes a quote ID. Each quote works once.</span></div>
+          <div class="cs-row"><span class="cs-label">API key</span><span class="cs-val">Every call needs one. The repo includes a demo key, so you can make your first call in about a minute.</span></div>
+        </div>
+
+        <div class="code-panel cs-code">
+          <p class="code-caption">Quote first, then order</p>
+<pre><b>POST</b> /quotes → <b>201</b> { "id": "q_…", "price": 16.50 }
+<b>POST</b> /orders { "quote_id": "q_…" } → <b>201</b>
+<b>POST</b> /orders { "quote_id": "q_…" } → <b class="accent">409</b> quote already used</pre>
+        </div>
+
+        <h2>Decisions I made</h2>
+        <p><strong>Spec first, checked on every push.</strong> I wrote the OpenAPI spec before any code. Spectral lints it in GitHub Actions, and a custom rule fails the build if an endpoint has no authentication.</p>
+        <p><strong>Errors that tell you what to do.</strong> Every error has the same shape: a code, a message, the field that's wrong and a fix. Ask for pineapple and the fix points you to <code>GET /toppings</code>. (Pineapple isn't on the menu. That's a product decision.)</p>
+        <p><strong>Quote first, then order.</strong> Once Claude could build pizzas through MCP, the obvious question was what stops an AI from ordering something you didn't mean to. So I split pricing and ordering into separate steps in the API, and only ordering commits money. The hard rules live in the service, not just in the AI app's approval prompt. Moving the MCP server to this flow is next.</p>
+        <p><strong>Fast onboarding over a locked-down repo.</strong> The public repo uses a harmless demo key so anyone can run it. A hosted copy would use real keys kept out of the code.</p>
+
+        <h2>What I learned</h2>
+        <ul class="cs-list">
+          <li>An MCP tool's description is the only documentation the AI reads. Writing it is API docs for a new kind of developer.</li>
+          <li>Default linter rules mostly check documentation, not risk. The rule that mattered most was one I had to write myself.</li>
+        </ul>
+
+        <h2>What's next</h2>
+        <p>Automated tests in CI, webhooks (starting with <code>quote.expired</code>), and a developer portal with self-serve sandbox keys and a time-to-first-call funnel.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="tools.html">Tools</a>
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/mharrisbuilds" target="_blank" rel="noopener">X</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://mikeharris.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
