@@ -3,6 +3,20 @@
   "goal": 1000,
   "days": [
     {
+      "day": 13,
+      "date": "2026-12-20",
+      "summary": "Added quote-then-order to Pizza Builder and planned how to test it.",
+      "did": [
+        "Added a sequence diagram to the Pizza Builder case study: quote, then order, then a 409 if you reuse the quote.",
+        "Built quotes and orders into the Pizza Builder service, plus GET /orders/{id}, spec first, and tested every error case by hand with curl.",
+        "Added automated tests, evals and contract tests to the Pizza Builder plan."
+      ],
+      "learned": [
+        "Splitting quote from order lets an AI agent price freely while only one call spends money. The hard rules belong in the service, not just the approval prompt.",
+        "Evals test the AI side, so you measure a pass rate instead of a strict pass or fail."
+      ]
+    },
+    {
       "day": 12,
       "date": "2026-12-19",
       "summary": "Worked out how an AI should order a pizza safely: quote first, then order. Wrote the spec and planned sign-in with OAuth.",
