@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 14,
+      "date": "2026-12-21",
+      "summary": "Moved my Pizza Builder MCP tools to quote-then-order, added my first automated test and sent my first webhook.",
+      "did": [
+        "Updated the Pizza Builder MCP server to the new quote and order flow, then tested it in Claude. It came back with a $16.50 quote and waited for my yes before ordering.",
+        "Added my first automated test (JUnit), checking that one quote can only be ordered once, and set GitHub to run it on every push.",
+        "Built a quote.expired webhook. The service now notices when an unordered quote expires and sends the event on its own. I tested it with webhook.site and added a Webhooks section to the README.",
+        "Made wrong URLs and methods return a helpful error instead of a generic one."
+      ],
+      "learned": [
+        "When Claude got ahead of me and wrote a test before explaining it, I had it stop and teach me first. Slower, but now I can explain what got built.",
+        "Webhooks flip the roles. The API calls the developer's app, so most of the hard work, like checking a message is genuine and ignoring repeats, lands on the developer.",
+        "Developers usually own their tests, and CI runs the full suite on every push."
+      ]
+    },
+    {
       "day": 13,
       "date": "2026-12-20",
       "summary": "Added quote-then-order to Pizza Builder and planned how to test it.",
