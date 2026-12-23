@@ -80,6 +80,8 @@ ul { list-style: none; }
   color: var(--muted);
 }
 
+.hero p + p { margin-top: 16px; }
+
 /* ─── Sections ───────────────────────── */
 .section { padding: 0 0 88px; }
 
