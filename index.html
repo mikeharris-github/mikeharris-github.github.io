@@ -58,18 +58,12 @@
             <a class="lab-link" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
           </div>
         </div>
-        <div class="code-panel" aria-label="Example request and error response">
-<pre><b>POST</b> /quotes
-{ "size": "large", "crust": "pan",
-  "toppings": ["pineapple"] }</pre>
-          <hr />
-<pre><b class="accent">400</b> Bad Request
-{
-  "code": "unknown_topping",
-  "field": "toppings",
-  "fix": "See GET /toppings for the menu"
-}</pre>
-          <p class="code-caption">Every error tells you how to fix it.</p>
+        <div class="chat-panel" role="group" aria-label="Example of ordering a pizza through Claude">
+          <p class="chat-msg chat-you"><span class="chat-who">You</span>Order me a large pan pizza with pepperoni and jalapeños.</p>
+          <p class="chat-msg"><span class="chat-who">Claude <code>POST /quotes</code></span>That's The Spicy Pan, $16.50. The quote is good for 15 minutes. Want me to order it?</p>
+          <p class="chat-msg chat-you"><span class="chat-who">You</span>Yes</p>
+          <p class="chat-msg"><span class="chat-who">Claude <code>POST /orders</code></span>Done, your order is placed.</p>
+          <p class="chat-caption">You see the price before anything is ordered.</p>
         </div>
       </div>
 
