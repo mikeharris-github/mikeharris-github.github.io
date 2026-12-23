@@ -36,7 +36,7 @@
       <a class="lab-link-primary" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
 
       <div class="cs-stats">
-        <div class="stat"><span class="stat-num">7</span><span class="stat-label">endpoints</span></div>
+        <div class="stat"><span class="stat-num">8</span><span class="stat-label">endpoints</span></div>
         <div class="stat"><span class="stat-num">15 min</span><span class="stat-label">quotes expire</span></div>
         <div class="stat"><span class="stat-num">~1 min</span><span class="stat-label">to a first call</span></div>
       </div>
@@ -47,10 +47,12 @@
 
         <h2>What it does</h2>
         <div class="cs-rows">
+          <div class="cs-row"><span class="cs-label">Get a key</span><span class="cs-val">Enter an email on the sign-up page and get a sandbox key right away.</span></div>
           <div class="cs-row"><span class="cs-label">Browse the menu</span><span class="cs-val"><code>GET /sizes</code>, <code>/crusts</code> and <code>/toppings</code></span></div>
           <div class="cs-row"><span class="cs-label">Get a price</span><span class="cs-val"><code>POST /quotes</code> returns a priced quote that expires after 15 minutes.</span></div>
           <div class="cs-row"><span class="cs-label">Place the order</span><span class="cs-val"><code>POST /orders</code> takes a quote ID. Each quote works once.</span></div>
-          <div class="cs-row"><span class="cs-label">API key</span><span class="cs-val">Every call needs one. The repo includes a demo key, so you can make your first call in about a minute.</span></div>
+          <div class="cs-row"><span class="cs-label">Know when a quote expires</span><span class="cs-val">A <code>quote.expired</code> webhook tells your app, so it doesn't have to keep checking.</span></div>
+          <div class="cs-row"><span class="cs-label">API key</span><span class="cs-val">Every call needs one, except sign-up. The repo includes a demo key, so you can make your first call in about a minute.</span></div>
         </div>
 
         <figure class="seq" aria-labelledby="seq-cap">
@@ -91,7 +93,7 @@
         <h2>Decisions I made</h2>
         <p><strong>Spec first, checked on every push.</strong> I wrote the OpenAPI spec before any code. Spectral lints it in GitHub Actions, and a custom rule fails the build if an endpoint has no authentication.</p>
         <p><strong>Errors that tell you what to do.</strong> Every error has the same shape: a code, a message, the field that's wrong and a fix. Ask for pineapple and the fix points you to <code>GET /toppings</code>. (Pineapple isn't on the menu. That's a product decision.)</p>
-        <p><strong>Quote first, then order.</strong> Once Claude could build pizzas through MCP, the obvious question was what stops an AI from ordering something you didn't mean to. So I split pricing and ordering into separate steps in the API, and only ordering commits money. The hard rules live in the service, not just in the AI app's approval prompt. Moving the MCP server to this flow is next.</p>
+        <p><strong>Quote first, then order.</strong> Once Claude could build pizzas through MCP, the obvious question was what stops an AI from ordering something you didn't mean to. So I split pricing and ordering into separate steps in the API, and only ordering commits money. The hard rules live in the service, not just in the AI app's approval prompt. The MCP server works the same way: Claude shows you the price and is told to wait for your yes before it orders.</p>
         <p><strong>Fast onboarding over a locked-down repo.</strong> The public repo uses a harmless demo key so anyone can run it. A hosted copy would use real keys kept out of the code.</p>
 
         <h2>What I learned</h2>
@@ -101,7 +103,7 @@
         </ul>
 
         <h2>What's next</h2>
-        <p>Automated tests in CI, webhooks (starting with <code>quote.expired</code>), and a developer portal with self-serve sandbox keys and a time-to-first-call funnel.</p>
+        <p>A fuller developer portal: sign-in, a dashboard, and a funnel that shows how long it takes developers to make their first call. After that, more on webhooks (signed events, retries and letting developers register their own URLs) and more automated tests.</p>
       </div>
     </article>
   </main>
