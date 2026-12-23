@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 15,
+      "date": "2026-12-22",
+      "summary": "Built a sign-up page for my Pizza Builder API, then moved its keys into a database and stored only a hash of each one.",
+      "did": [
+        "Built a sign-up page for the Pizza Builder API. You enter an email, get a sandbox key and test it right on the page.",
+        "Changed the test button so it shows the request it sent. I noticed I only trusted the curl command more because it showed me the request.",
+        "Moved the keys from memory into an H2 database so they survive a restart. Then I changed it to save only a SHA-256 hash of each key.",
+        "Added a line to the README about which error comes back when an already-ordered quote gets sent again after it expires."
+      ],
+      "learned": [
+        "I trusted the curl command more than the test button until the button showed me the request it sent. Then I switched. Seeing what was sent matters as much as seeing that it worked.",
+        "If you store a hash, a stolen database holds no working keys. The tradeoff is that a lost key can't be looked up, only replaced, so the page has to say \"copy it now.\"",
+        "When two errors are both true, return the one that leads the developer to the safest next step."
+      ]
+    },
+    {
       "day": 14,
       "date": "2026-12-21",
       "summary": "Moved my Pizza Builder MCP tools to quote-then-order, added my first automated test and sent my first webhook.",
