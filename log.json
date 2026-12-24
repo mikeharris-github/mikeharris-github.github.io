@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 17,
+      "date": "2026-12-24",
+      "summary": "Started tracking the first steps developers take in my Pizza Builder portal, with a simple funnel page.",
+      "did": [
+        "Built a simple funnel page showing totals and the typical time from sign-up to first call. In my own testing: 3 sign-ups, 2 first calls (67%), and about 22 seconds to the first call.",
+        "Added a small events table to Pizza Builder that records two moments for each developer: signing up, and making their first successful API call. Each counts once per developer, not per key.",
+        "Left out the shared demo key and test sign-ups from before tracking started, so they don't skew the numbers.",
+        "Planned next: quotes, orders, failed order attempts with their error codes, and where each call came from (the test button, a developer's own code, or an AI agent)."
+      ],
+      "learned": [
+        "Use the median, not the average. One developer who takes two days would throw the average off.",
+        "Read the share and the time together. Time to first call only counts people who made one, so it hides everyone who gave up.",
+        "Count developers, not keys. One person can create several keys."
+      ]
+    },
+    {
       "day": 15,
       "date": "2026-12-22",
       "summary": "Built a sign-up page for my Pizza Builder API, then moved its keys into a database and stored only a hash of each one.",
