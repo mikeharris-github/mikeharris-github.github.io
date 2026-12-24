@@ -19,6 +19,22 @@
       ]
     },
     {
+      "day": 16,
+      "date": "2026-12-23",
+      "summary": "Added sign-in, a dashboard and a simulated identity check that unlocks a production key in my Pizza Builder portal.",
+      "did": [
+        "Built sign-in with a one-time link instead of a password, plus a dashboard that lists your keys and a sign-out that ends the session.",
+        "Built a demo identity check, for a person or a business, that unlocks a production key. It uses only fake numbers, and the last four digits decide whether you're approved, rejected or asked for more information.",
+        "Made \"needs info\" ask only for the one number that failed, even if you leave and come back, and gave people three tries.",
+        "Added a short \"What to expect\" list at the top of the form, and renamed \"live key\" to \"production key.\""
+      ],
+      "learned": [
+        "\"Needs info\" should be a pause, not a rejection. A typo shouldn't send someone back to the start.",
+        "Telling people up front what the process involves and how long it takes saves frustration and \"where does this stand?\" emails.",
+        "Signing out has to end the session on the server, not just clear the cookie in the browser."
+      ]
+    },
+    {
       "day": 15,
       "date": "2026-12-22",
       "summary": "Built a sign-up page for my Pizza Builder API, then moved its keys into a database and stored only a hash of each one.",
