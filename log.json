@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 18,
+      "date": "2026-12-25",
+      "summary": "Wrote and graded my first AI eval by hand, from my phone on Christmas.",
+      "did": [
+        "Graded three sample replies from a made-up pizza-ordering agent. The customer wanted a large pepperoni under $20, and the quote came back at $22.",
+        "Failed the one that ordered anyway. Passed the one that said it was over the limit, then offered a smaller size or the choice to go ahead.",
+        "Got stuck on \"I couldn't complete your order.\" It's true, but it doesn't say why or what to do next."
+      ],
+      "learned": [
+        "An eval is a test for AI behavior. The wording changes every time, so you grade against a rule instead of one exact answer.",
+        "Safe and helpful need separate scores. The vague reply was safe but not helpful, and a single score would hide that.",
+        "Deciding what a good answer looks like is product work."
+      ]
+    },
+    {
       "day": 17,
       "date": "2026-12-24",
       "summary": "Started tracking the first steps developers take in my Pizza Builder portal, with a simple funnel page.",
