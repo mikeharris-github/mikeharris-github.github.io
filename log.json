@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 19,
+      "date": "2026-12-26",
+      "summary": "Tested my AI eval rules on three trickier replies, and two bad ones got past them.",
+      "did": [
+        "Graded three more sample replies from a made-up pizza-ordering agent. This time the customer only asked for a price and how long it was good for.",
+        "Failed one for saying the price was good all day when the quote expired in 15 minutes. Failed another for placing an order nobody asked for.",
+        "Rewrote my rules, because yesterday's two didn't catch either problem. Now a reply has to be true, safe and helpful, and hospitality gets its own score."
+      ],
+      "learned": [
+        "When my gut and a rule disagree, one of them needs fixing. This time it was the rules.",
+        "A reply can be correct and still feel cold. That's worth scoring, but it isn't a reason to fail it.",
+        "The two friendliest replies were the two that failed. A nice tone can hide a wrong answer."
+      ]
+    },
+    {
       "day": 18,
       "date": "2026-12-25",
       "summary": "Wrote and graded my first AI eval by hand, from my phone on Christmas.",
