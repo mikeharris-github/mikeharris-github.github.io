@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 20,
+      "date": "2026-12-27",
+      "summary": "Checked an AI judge's work, and planned the quickstart for my Pizza Builder portal.",
+      "did": [
+        "Reviewed a practice example where one AI graded another. A made-up pizza bot told a customer with a nut allergy that the pizza was nut-free, with nothing to back it up. The judge gave it full marks.",
+        "Mapped the quickstart in four steps: get a key, test it, get a quote, place the order. They match the steps I'm already tracking in my funnel.",
+        "Decided to use a button for the first test, then lead with a curl command for the quote and order, with a Run button as the backup.",
+        "Had Claude compare how Stripe, Square, PayPal and Plaid get developers to a first call."
+      ],
+      "learned": [
+        "Sometimes the right answer is \"I don't know.\" A confident answer isn't the same as a true one, and an AI judge can fall for it too.",
+        "A quickstart should pick the next step for you, not send you off to read the docs.",
+        "Fill in the key for them. I lost two minutes on Friday to one missing quote mark after pasting mine in by hand."
+      ]
+    },
+    {
       "day": 19,
       "date": "2026-12-26",
       "summary": "Tested my AI eval rules on three trickier replies, and two bad ones got past them.",
