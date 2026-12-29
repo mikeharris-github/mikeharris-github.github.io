@@ -3,6 +3,22 @@
   "goal": 1000,
   "days": [
     {
+      "day": 21,
+      "date": "2026-12-28",
+      "summary": "Finished the first version of my Pizza Builder funnel, and it found problems with my own API.",
+      "did": [
+        "Added first quotes and first orders to the funnel page, plus a column showing how many developers make it from each step to the next.",
+        "Started saving every failed order with its error code, and showed the totals on the page.",
+        "Fixed an error message that told developers to send a pizza when they needed to send a quote ID.",
+        "Sorted five AI examples into chatbot, fixed workflow or agent. Only one was an agent."
+      ],
+      "learned": [
+        "I built this API and still had to ask how to place an order. The quickstart needs to hand people the commands.",
+        "Check your data before trusting a drop. Some of my sign-ups came in before I was tracking quotes.",
+        "What makes something an agent is who decides the next step."
+      ]
+    },
+    {
       "day": 20,
       "date": "2026-12-27",
       "summary": "Checked an AI judge's work, and planned the quickstart for my Pizza Builder portal.",
