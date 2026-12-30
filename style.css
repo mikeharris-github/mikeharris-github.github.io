@@ -595,3 +595,19 @@ a.note:hover .note-title { color: var(--accent); }
 .chat-who { display: block; margin-bottom: 2px; font-size: 12px; color: var(--muted); }
 .chat-who code { margin-left: 6px; font-size: 12px; }
 .chat-caption { margin-top: 4px; font-size: 13px; color: var(--muted); }
+
+/* ─── Screenshots ────────────────────── */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; margin-bottom: 36px; }
+.shot { margin: 0; }
+.shot a { display: block; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.shot a:hover, .shot a:focus-visible { border-color: var(--accent); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { font-size: 14px; line-height: 1.5; color: var(--muted); margin-top: 10px; }
+@media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
+
+/* ─── Two projects in the Lab ────────── */
+.lab-card + .lab-card { margin-top: 24px; }
+.lab-shot { flex: 1 1 340px; min-width: 0; align-self: center; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.lab-shot:hover, .lab-shot:focus-visible { border-color: var(--accent); }
+.lab-shot img { display: block; width: 100%; height: auto; }
+.inline-link { color: var(--accent); }

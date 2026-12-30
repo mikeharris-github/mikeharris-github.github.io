@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Developer Portal · Mike Harris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site-header">
+    <a class="logo" href="index.html">Mike Harris</a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="index.html#lab" aria-current="page">Lab</a></li>
+        <li><a href="notes.html">Notes</a></li>
+        <li><a href="days.html">1,000 days</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="note-page">
+      <a class="back-link" href="index.html#lab">← Back to Lab</a>
+      <p class="status"><span class="dot" aria-hidden="true"></span>Building now · Started Dec 2026</p>
+      <h1>Developer Portal</h1>
+      <p class="lede">Where developers get a key, make a first call and learn to use an API. <a class="inline-link" href="pizza-builder.html">Pizza Builder</a> is the first API on it, and more are planned.</p>
+      <a class="lab-link-primary" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
+
+      <div class="prose">
+        <h2>What it looks like</h2>
+        <p>It runs on my laptop for now, so here are some pictures. The design is plain on purpose. I'm getting the steps right first. Select a picture to see it full size.</p>
+        <div class="shots">
+          <figure class="shot">
+            <a href="images/portal-home.png"><img src="images/portal-home.png" width="1600" height="1360" loading="lazy" alt="The portal home page, with a Get started button and a card for the Pizza Builder API" /></a>
+            <figcaption><strong>Home page.</strong> One place to start. Pizza Builder is the first API on it.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="images/portal-quickstart.png"><img src="images/portal-quickstart.png" width="1600" height="1360" loading="lazy" alt="Step 3 of the quickstart: a ready-to-paste command for a pizza quote, and the response" /></a>
+            <figcaption><strong>Quickstart.</strong> Four steps, from getting a key to a first order. Your key is already in every command.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="images/portal-explorer.png"><img src="images/portal-explorer.png" width="1600" height="1360" loading="lazy" alt="The API explorer, with a box for your key and a list of endpoints" /></a>
+            <figcaption><strong>API explorer.</strong> Try every endpoint from the page. It's built from the API spec, so the two always match.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="images/portal-funnel.png"><img src="images/portal-funnel.png" width="1600" height="1360" loading="lazy" alt="The funnel page: a table of steps from sign-up to first order, and a table of where calls come from" /></a>
+            <figcaption><strong>Developer funnel.</strong> Shows where developers stop, and whether they used a button, their own code or an AI agent. These numbers are from my own testing.</figcaption>
+          </figure>
+        </div>
+
+        <h2>Why I built it</h2>
+        <p>I used to manage an API developer portal, where other teams built the APIs. This time I wanted to build one myself and go through it as the developer. I kept it small, so I can change something, try it and see if it got better.</p>
+
+        <h2>What a developer can do</h2>
+        <div class="cs-rows">
+          <div class="cs-row"><span class="cs-label">Start fast</span><span class="cs-val">Enter an email, get a sandbox key and test it with one click.</span></div>
+          <div class="cs-row"><span class="cs-label">Follow the quickstart</span><span class="cs-val">Go from a key to a first order in four steps.</span></div>
+          <div class="cs-row"><span class="cs-label">Try any endpoint</span><span class="cs-val">Send real requests from the API explorer, without writing code.</span></div>
+          <div class="cs-row"><span class="cs-label">Look things up</span><span class="cs-val">Each API gets a page with its endpoints, rules and errors.</span></div>
+          <div class="cs-row"><span class="cs-label">Manage keys</span><span class="cs-val">Sign in with a one-time link to see your keys on a dashboard.</span></div>
+          <div class="cs-row"><span class="cs-label">Go live</span><span class="cs-val">Pass an identity check, as a person or a business, to get a production key. The check is simulated and only takes made-up details.</span></div>
+        </div>
+
+        <h2>Decisions I made</h2>
+        <p><strong>Check identity before production, not before trying it.</strong> A sandbox key works right away. You only have to prove who you are when you want a production key, so nobody waits just to see if the API is useful.</p>
+        <p><strong>"Needs info" is a pause, not a rejection.</strong> If one number is wrong, the portal asks for that number again and keeps your sandbox key working. A typo shouldn't mean starting over.</p>
+        <p><strong>Use the median for time to first call.</strong> One developer who comes back two days later would make the average look terrible for everyone.</p>
+        <p><strong>Track where each call comes from.</strong> Clicking a test button isn't the same as calling the API from your own code, so the funnel counts them separately. AI agents get their own row too.</p>
+        <p><strong>Only set speed goals for what the portal controls.</strong> Getting a key and testing it should be fast. When a developer calls from their own app depends on their schedule, so I look at whether it happens, not how quickly.</p>
+
+        <h2>What I learned</h2>
+        <ul class="cs-list">
+          <li>Using it like a new developer found things I'd missed while building. The pages didn't connect, and it asked me to sign in when I already was. Both are fixed.</li>
+          <li>Copy and paste is a real step. My first quote took about two minutes because I dropped a quote mark while pasting in my key. Now the commands come with the key already in them.</li>
+          <li>People skip warnings. The identity form said it was a demo, and I still typed my real address. Now the reminder sits next to the boxes.</li>
+        </ul>
+
+        <h2>What's next</h2>
+        <p>A short video of the whole thing, then a second API with its own page. I want to see how much of the portal it can reuse. The visual design comes last.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Mike Harris</span>
+    <span class="footer-links">
+      <a href="tools.html">Tools</a>
+      <a href="https://github.com/mikeharris-github" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://x.com/mharrisbuilds" target="_blank" rel="noopener">X</a>
+      <a href="mailto:mikeharris.mailbox@gmail.com">Email</a>
+    </span>
+  </footer>
+
+</div>
+<script data-goatcounter="https://mikeharris.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
