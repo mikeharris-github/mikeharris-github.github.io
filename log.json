@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 23,
+      "date": "2026-12-30",
+      "summary": "Turned my Pizza Builder pages into a real developer portal, then fixed what bugged me as its first user.",
+      "did": [
+        "Built a home page, a quickstart, a page for the Pizza Builder API and an API explorer that lets you try every endpoint, plus a menu that connects them. Claude wrote the code. I made the calls and tested it.",
+        "Started tracking where each API call comes from: a button on the portal, a developer's own code or an AI agent.",
+        "Used it like a new developer and fixed what got in my way. It asked me to sign in when I already was, and most pages had no way to sign out.",
+        "Gave the developer portal its own page on this site, separate from Pizza Builder."
+      ],
+      "learned": [
+        "Every page worked on its own, and it still felt like seven separate things. Connecting them mattered as much as building them.",
+        "AI made the building fast. Noticing what was annoying was still my job."
+      ]
+    },
+    {
       "day": 22,
       "date": "2026-12-29",
       "summary": "Updated my Pizza Builder case study, planned call-source tracking, and caught an AI leaving something out of its own step list.",
