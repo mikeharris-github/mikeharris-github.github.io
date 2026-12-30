@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 22,
+      "date": "2026-12-29",
+      "summary": "Updated my Pizza Builder case study, planned call-source tracking, and caught an AI leaving something out of its own step list.",
+      "did": [
+        "Updated the \"What's next\" section of my Pizza Builder case study, since sign-in, the key dashboard and the funnel are now built.",
+        "Planned how to track where Pizza Builder calls come from: the test button, curl, a developer's own app or an AI agent, saving the first call from each source.",
+        "Gave an AI a task that needed several web searches, had it list every step, then judged the steps. It had dropped the closest good option and never said so.",
+        "Set up a nightly backup task that publishes this log's entry if I haven't by 10 PM."
+      ],
+      "learned": [
+        "A clean answer can hide what got left out. Even the AI's list of steps skipped the option it dropped, so agents should report what they ruled out and why.",
+        "Only set speed goals on the parts I control. Time to a first call measures my portal, but whether developers ever call from their own code is a yes or no, measured within a set window."
+      ]
+    },
+    {
       "day": 21,
       "date": "2026-12-28",
       "summary": "Finished the first version of my Pizza Builder funnel, and it found problems with my own API.",
