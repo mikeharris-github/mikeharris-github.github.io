@@ -477,7 +477,7 @@ a.note:hover .note-title { color: var(--accent); }
   flex-wrap: wrap;
   gap: 32px;
   padding: 28px;
-  border: 1px solid var(--line);
+  border: 1px solid #bdbab4;
   border-radius: 12px;
 }
 .lab-main { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 14px; }
@@ -606,7 +606,7 @@ a.note:hover .note-title { color: var(--accent); }
 @media (max-width: 640px) { .shots { grid-template-columns: 1fr; } }
 
 /* ─── Two projects in the Lab ────────── */
-.lab-card + .lab-card { margin-top: 24px; }
+.lab-card + .lab-card { margin-top: 48px; }
 .lab-shot { flex: 1 1 340px; min-width: 0; align-self: center; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
 .lab-shot:hover, .lab-shot:focus-visible { border-color: var(--accent); }
 .lab-shot img { display: block; width: 100%; height: auto; }
