@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 24,
+      "date": "2026-12-31",
+      "summary": "Added a second API to my developer portal, moved every page to a new design, and started a second brain in Obsidian.",
+      "did": [
+        "Added a Store Locator API to my developer portal: send a zip code, get the three nearest made-up pizza stores, filtered by delivery or carryout. Claude wrote the code. I made the calls and tested it.",
+        "Set different rules for each API. One production key works for both, but Pizza Builder needs an identity check first and Store Locator doesn't. New products start locked.",
+        "Moved every portal page to one shared design, and made switching APIs in the explorer clearer after it confused me while testing.",
+        "Started a second brain in Obsidian, with a folder for daily notes, so any AI tool I point at it can use what I've written."
+      ],
+      "learned": [
+        "Names are part of the product. AI suggested \"service\" for a setting, and I worried developers might misread it. \"Order type\" says what it means.",
+        "Low-risk data doesn't always mean no checks. Mastercard verifies companies before they can use its ATM location data in production."
+      ]
+    },
+    {
       "day": 23,
       "date": "2026-12-30",
       "summary": "Turned my Pizza Builder pages into a real developer portal, then fixed what bugged me as its first user.",
