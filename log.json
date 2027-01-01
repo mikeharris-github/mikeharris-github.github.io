@@ -259,7 +259,6 @@
       "summary": "Made my first direct call to the Claude API and wrote up what I learned.",
       "did": [
         "Made my first direct call to the Claude API from Terminal. No app, no SDK, just a raw request and JSON back.",
-        "Published a note: \"What setting up the Claude API taught me about learning with AI.\"",
         "Installed Claude Code in Terminal, fixing a PATH issue along the way."
       ],
       "learned": [
