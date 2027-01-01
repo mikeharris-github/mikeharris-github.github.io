@@ -32,24 +32,24 @@
       <a class="back-link" href="index.html#lab">← Back to Lab</a>
       <p class="status"><span class="dot" aria-hidden="true"></span>Building now · Started Dec 2026</p>
       <h1>Developer Portal</h1>
-      <p class="lede">Where developers get a key, make a first call and learn to use an API. <a class="inline-link" href="pizza-builder.html">Pizza Builder</a> is the first API on it, and more are planned.</p>
+      <p class="lede">Where developers get a key, make a first call and learn to use an API. Two APIs are on it so far: <a class="inline-link" href="pizza-builder.html">Pizza Builder</a> and a store locator. More are planned.</p>
       <a class="lab-link-primary" href="https://github.com/mikeharris-github/pizza-builder" target="_blank" rel="noopener">View on GitHub ↗</a>
 
       <div class="prose">
         <h2>What it looks like</h2>
-        <p>It runs on my laptop for now, so here are some pictures. The design is plain on purpose. I'm getting the steps right first. Select a picture to see it full size.</p>
+        <p>It runs on my laptop for now, so here are some pictures. Select one to see it full size.</p>
         <div class="shots">
           <figure class="shot">
-            <a href="images/portal-home.png"><img src="images/portal-home.png" width="1600" height="1360" loading="lazy" alt="The portal home page, with a Get started button and a card for the Pizza Builder API" /></a>
-            <figcaption><strong>Home page.</strong> One place to start. Pizza Builder is the first API on it.</figcaption>
+            <a href="images/portal-home.png"><img src="images/portal-home.png" width="1600" height="1360" loading="lazy" alt="The portal home page, with a Get started button and a card for each API" /></a>
+            <figcaption><strong>Home page.</strong> One place to start, with a card for each API.</figcaption>
           </figure>
           <figure class="shot">
             <a href="images/portal-quickstart.png"><img src="images/portal-quickstart.png" width="1600" height="1360" loading="lazy" alt="Step 3 of the quickstart: a ready-to-paste command for a pizza quote, and the response" /></a>
             <figcaption><strong>Quickstart.</strong> Four steps, from getting a key to a first order. Your key is already in every command.</figcaption>
           </figure>
           <figure class="shot">
-            <a href="images/portal-explorer.png"><img src="images/portal-explorer.png" width="1600" height="1360" loading="lazy" alt="The API explorer, with a box for your key and a list of endpoints" /></a>
-            <figcaption><strong>API explorer.</strong> Try every endpoint from the page. It's built from the API spec, so the two always match.</figcaption>
+            <a href="images/portal-explorer.png"><img src="images/portal-explorer.png" width="1600" height="1360" loading="lazy" alt="The API explorer, with a choice of two APIs and a box for your key" /></a>
+            <figcaption><strong>API explorer.</strong> Pick an API and try every endpoint from the page. It's built from the API specs, so the two always match.</figcaption>
           </figure>
           <figure class="shot">
             <a href="images/portal-funnel.png"><img src="images/portal-funnel.png" width="1600" height="1360" loading="lazy" alt="The funnel page: a table of steps from sign-up to first order, and a table of where calls come from" /></a>
@@ -67,11 +67,11 @@
           <div class="cs-row"><span class="cs-label">Try any endpoint</span><span class="cs-val">Send real requests from the API explorer, without writing code.</span></div>
           <div class="cs-row"><span class="cs-label">Look things up</span><span class="cs-val">Each API gets a page with its endpoints, rules and errors.</span></div>
           <div class="cs-row"><span class="cs-label">Manage keys</span><span class="cs-val">Sign in with a one-time link to see your keys on a dashboard.</span></div>
-          <div class="cs-row"><span class="cs-label">Go live</span><span class="cs-val">Pass an identity check, as a person or a business, to get a production key. The check is simulated and only takes made-up details.</span></div>
+          <div class="cs-row"><span class="cs-label">Go live</span><span class="cs-val">Create a production key from your dashboard. It works with the store locator right away. Pizza Builder needs an identity check first, which is simulated and only takes made-up details.</span></div>
         </div>
 
         <h2>Decisions I made</h2>
-        <p><strong>Check identity before production, not before trying it.</strong> A sandbox key works right away. You only have to prove who you are when you want a production key, so nobody waits just to see if the API is useful.</p>
+        <p><strong>Match the check to the risk.</strong> A sandbox key works right away for everything. In production, the store locator is open because its data is public. Pizza Builder places orders, so you have to prove who you are first.</p>
         <p><strong>"Needs info" is a pause, not a rejection.</strong> If one number is wrong, the portal asks for that number again and keeps your sandbox key working. A typo shouldn't mean starting over.</p>
         <p><strong>Use the median for time to first call.</strong> One developer who comes back two days later would make the average look terrible for everyone.</p>
         <p><strong>Track where each call comes from.</strong> Clicking a test button isn't the same as calling the API from your own code, so the funnel counts them separately. AI agents get their own row too.</p>
@@ -85,7 +85,7 @@
         </ul>
 
         <h2>What's next</h2>
-        <p>A short video of the whole thing, then a second API with its own page. I want to see how much of the portal it can reuse. The visual design comes last.</p>
+        <p>An API with customer data, so I can work through sign-in and consent with OAuth. Then a short video of the whole thing.</p>
       </div>
     </article>
   </main>
