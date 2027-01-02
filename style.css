@@ -292,6 +292,8 @@ a.note:hover .note-title { color: var(--accent); }
 }
 .prose { max-width: 680px; padding-bottom: 88px; }
 .prose p { font-size: 18px; line-height: 1.7; color: var(--muted); margin-bottom: 24px; }
+.prose p a { color: var(--accent); }
+.prose p a:hover { text-decoration: underline; }
 
 /* ─── 1,000 days page ────────────────── */
 .days-stats {
@@ -396,7 +398,7 @@ a.note:hover .note-title { color: var(--accent); }
 /* ─── About: path and now ────────────── */
 .mini-head{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--soft);margin-bottom:20px}
 .path{padding-bottom:64px;max-width:1040px}
-.tl{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:relative;gap:16px}
+.tl{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;gap:16px}
 .tl::before{content:"";position:absolute;left:6px;right:0;top:6px;height:2px;background:var(--line)}
 .tl-item{position:relative;display:flex;flex-direction:column;gap:4px;padding-top:28px}
 .tl-dot{position:absolute;top:0;left:0;width:14px;height:14px;border-radius:50%;background:#fff;border:2px solid var(--text)}
