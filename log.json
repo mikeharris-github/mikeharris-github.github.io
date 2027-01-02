@@ -3,6 +3,21 @@
   "goal": 1000,
   "days": [
     {
+      "day": 25,
+      "date": "2027-01-01",
+      "summary": "Set permissions for my AI pizza bot, finished the Store Locator work on my developer portal, and started a Loyalty API to learn OAuth.",
+      "did": [
+        "Defined what my AI pizza bot can do on its own, what needs a person's yes, and what's off limits: look up prices freely, confirm every order first, never show someone else's order.",
+        "Updated the developer portal page on my site with the new design, both APIs and my own test funnel numbers.",
+        "Picked a loyalty program as my first API with customer data and wrote its spec: one endpoint that returns only the signed-in customer's points. Claude drafted the code, and I haven't run it yet.",
+        "Set up a Daily folder and a template in Obsidian for my daily notes."
+      ],
+      "learned": [
+        "Telling an AI agent \"never\" is only an instruction. The strictest rules have to be enforced by the system around it.",
+        "An API key says which developer is calling. OAuth adds which customer said yes, and what they allowed."
+      ]
+    },
+    {
       "day": 24,
       "date": "2026-12-31",
       "summary": "Added a second API to my developer portal, moved every page to a new design, and started a second brain in Obsidian.",
